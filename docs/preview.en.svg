@@ -1,50 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none" role="img" aria-label="Sidebar session tree: a parent session with two sibling child sessions indented under it, and a branch icon">
-  <rect x="8" y="8" width="624" height="284" rx="18" fill="#f8fafc"/>
-  <rect x="8" y="8" width="624" height="284" rx="18" stroke="#e2e8f0" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="340" viewBox="0 0 660 340" fill="none" role="img" aria-label="Sidebar session tree: session 5 with 5.1, 5.2 and 5.3 as parallel children, and 5.1.1 nested under 5.1">
+  <rect x="8" y="8" width="644" height="324" rx="18" fill="#f8fafc"/>
+  <rect x="8" y="8" width="644" height="324" rx="18" stroke="#e2e8f0" stroke-width="2"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
 
-  <!-- parent row -->
-  <rect x="40" y="46" width="16" height="16" rx="4" fill="#2563eb"/>
-  <rect x="66" y="50" width="230" height="9" rx="4.5" fill="#334155"/>
-  <rect x="306" y="50" width="120" height="9" rx="4.5" fill="#cbd5e1"/>
+    <text x="30" y="44" font-size="11" fill="#94a3b8" letter-spacing="1">SESSIONS</text>
 
-  <!-- connector -->
-  <path d="M48 66 V 96" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
-  <path d="M48 96 H 68" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
-  <path d="M48 96 H 68" stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-dasharray="0"/>
-  <path d="M48 128 H 68" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
-  <path d="M48 96 V 128" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+    <!-- parent row 5 -->
+    <path d="M30 70 l5 5 l5 -5" stroke="#64748b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="48" y="62" width="16" height="16" rx="4" fill="#2563eb"/>
+    <text x="74" y="75" font-size="13" font-weight="600" fill="#0f172a">5</text>
+    <text x="92" y="75" font-size="13" fill="#334155">Hardware resource check</text>
 
-  <!-- child 1 -->
-  <rect x="72" y="90" width="12" height="12" rx="3" fill="#94a3b8"/>
-  <rect x="94" y="92" width="180" height="8" rx="4" fill="#94a3b8"/>
-  <rect x="284" y="92" width="70" height="8" rx="4" fill="#e2e8f0"/>
+    <!-- connector from 5 down to the three children -->
+    <path d="M57 84 V 190" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M57 106 H 76" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M57 145 H 76" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M57 184 H 76" stroke="#cbd5e1" stroke-width="1.6" stroke-linecap="round"/>
 
-  <!-- child 2 -->
-  <rect x="72" y="122" width="12" height="12" rx="3" fill="#94a3b8"/>
-  <rect x="94" y="124" width="180" height="8" rx="4" fill="#94a3b8"/>
-  <rect x="284" y="124" width="70" height="8" rx="4" fill="#e2e8f0"/>
+    <!-- 5.1 -->
+    <rect x="80" y="100" width="14" height="14" rx="3.5" fill="#94a3b8"/>
+    <text x="102" y="112" font-size="12.5" font-weight="600" fill="#2563eb">5.1</text>
+    <text x="130" y="112" font-size="12.5" fill="#475569">for a server</text>
 
-  <!-- grandchild -->
-  <path d="M78 104 V 168" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
-  <path d="M78 168 H 100" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
-  <rect x="104" y="162" width="12" height="12" rx="3" fill="#cbd5e1"/>
-  <rect x="126" y="164" width="150" height="8" rx="4" fill="#cbd5e1"/>
+    <!-- 5.1.1 nested under 5.1 -->
+    <path d="M87 118 V 136" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M87 136 H 104" stroke="#e2e8f0" stroke-width="1.4" stroke-linecap="round"/>
+    <rect x="108" y="130" width="12" height="12" rx="3" fill="#cbd5e1"/>
+    <text x="126" y="141" font-size="11.5" font-weight="600" fill="#94a3b8">5.1.1</text>
+    <text x="168" y="141" font-size="11.5" fill="#94a3b8">CPU only</text>
 
-  <!-- other sessions -->
-  <rect x="40" y="206" width="16" height="16" rx="4" fill="#cbd5e1"/>
-  <rect x="66" y="210" width="210" height="9" rx="4.5" fill="#cbd5e1"/>
-  <rect x="40" y="240" width="16" height="16" rx="4" fill="#cbd5e1"/>
-  <rect x="66" y="244" width="180" height="9" rx="4.5" fill="#cbd5e1"/>
+    <!-- 5.2 -->
+    <rect x="80" y="139" width="14" height="14" rx="3.5" fill="#94a3b8"/>
+    <text x="102" y="151" font-size="12.5" font-weight="600" fill="#2563eb">5.2</text>
+    <text x="130" y="151" font-size="12.5" fill="#475569">for a laptop</text>
 
-  <!-- branch glyph -->
-  <g transform="translate(470 92)">
-    <rect x="-34" y="-38" width="176" height="170" rx="20" fill="#ffffff"/>
-    <rect x="-34" y="-38" width="176" height="170" rx="20" stroke="#e2e8f0" stroke-width="2"/>
-    <circle cx="18" cy="26" r="9" fill="#2563eb"/>
-    <path d="M18 35 V 58" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
-    <path d="M18 44 C 18 62, -6 58, -6 76" stroke="#2563eb" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <path d="M18 54 C 18 72, 42 68, 42 86" stroke="#94a3b8" stroke-width="4" stroke-linecap="round" fill="none"/>
-    <circle cx="-6" cy="84" r="9" fill="#94a3b8"/>
-    <circle cx="42" cy="94" r="9" fill="#94a3b8"/>
+    <!-- 5.3 -->
+    <rect x="80" y="178" width="14" height="14" rx="3.5" fill="#94a3b8"/>
+    <text x="102" y="190" font-size="12.5" font-weight="600" fill="#2563eb">5.3</text>
+    <text x="130" y="190" font-size="12.5" fill="#475569">table only</text>
+
+    <!-- other sessions -->
+    <rect x="48" y="222" width="16" height="16" rx="4" fill="#e2e8f0"/>
+    <text x="74" y="235" font-size="12.5" fill="#94a3b8">4  Skip Android splash ads</text>
+    <rect x="48" y="252" width="16" height="16" rx="4" fill="#e2e8f0"/>
+    <text x="74" y="265" font-size="12.5" fill="#94a3b8">6  Download the dsh-go build</text>
+
+    <!-- right side: what a click does -->
+    <rect x="360" y="64" width="270" height="224" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+    <text x="384" y="98" font-size="12" fill="#94a3b8">Click once on 5</text>
+
+    <rect x="384" y="112" width="150" height="36" rx="10" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+    <path d="M402 122 v10 M402 124 c0 6 8 4 8 10" stroke="#2563eb" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <circle cx="402" cy="120" r="2.6" fill="#2563eb"/>
+    <circle cx="410" cy="134" r="2.6" fill="#2563eb"/>
+    <text x="422" y="135" font-size="13" font-weight="600" fill="#1d4ed8">Branch chat</text>
+
+    <path d="M456 156 V 178" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round"/>
+    <path d="M450 172 l6 6 l6 -6" stroke="#cbd5e1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <text x="384" y="204" font-size="12" fill="#94a3b8">Click again for a parallel branch</text>
+    <rect x="384" y="216" width="64" height="26" rx="8" fill="#dbeafe"/>
+    <text x="398" y="234" font-size="12" font-weight="600" fill="#1d4ed8">5.4</text>
+    <rect x="456" y="216" width="64" height="26" rx="8" fill="#eef2f7"/>
+    <text x="470" y="234" font-size="12" fill="#64748b">5.5</text>
+    <text x="384" y="268" font-size="11.5" fill="#94a3b8">The current chat is never switched</text>
   </g>
 </svg>

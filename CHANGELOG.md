@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.4 — 2026-12-04
+
+### Fixed
+
+- The Chinese plugin page numbered its install steps 1, 2, 2, 3 because the index URL broke the ordered list; the steps are now a plain 1–3 list with the URL inline.
+
 ## 1.3.3 — 2026-12-04
 
 ### Changed

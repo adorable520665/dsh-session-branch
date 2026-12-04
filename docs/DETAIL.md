@@ -2,7 +2,7 @@
 
 > Turn one conversation into a tree: branch as many times as you want. Branch 5 repeatedly and you get **5.1, 5.2 and 5.3 side by side under 5** — not a single chain 5.1 → 5.1.1 → 5.1.1.1.
 
-![Sidebar session tree: a parent session with two sibling children indented below it, beside a branch icon](preview.en.svg)
+![Sidebar session tree: session 5 with 5.1, 5.2 and 5.3 as parallel children, and what each click adds](preview.en.svg)
 
 ## What it fixes
 
