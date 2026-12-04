@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Branch chat · session tree",
+    "description": "Fork one session into many parallel child conversations (5 → 5.1, 5.2, 5.3 …) shown as a collapsible tree in the sidebar, and start a branch from any assistant answer. Adds a “Branch chat” sidebar item, a per-answer branch button, exact parent links, launch-time folding, and arrows only where children exist.",
+    "detail": "docs/DETAIL.md"
+  }
+}

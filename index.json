@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Branch chat plugins",
+    "zh": "分支对话插件"
+  },
+  "description": {
+    "en": "DeepSeek Harness plugins by adorable520665.",
+    "zh": "adorable520665 的 DeepSeek Harness 插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-session-branch",
+      "title": {
+        "en": "Branch chat · session tree",
+        "zh": "分支对话 · 会话树"
+      },
+      "description": {
+        "en": "Fork one session into many parallel child conversations (5 → 5.1, 5.2, 5.3 …) shown as a collapsible tree in the sidebar, and start a branch from any assistant answer.",
+        "zh": "把一个会话反复分叉成多支并列的子对话（5 → 5.1、5.2、5.3 …），在左侧栏缩进成一棵可折叠的树；任意一条回答下面都能直接分叉。"
+      },
+      "icon": "./icon.svg",
+      "author": "adorable520665",
+      "homepage": "https://github.com/adorable520665/dsh-session-branch#readme",
+      "repository": {
+        "url": "https://github.com/adorable520665/dsh-session-branch"
+      },
+      "versions": [
+        {
+          "version": "1.3.0",
+          "publishTimestamp": 1796381518,
+          "source": {
+            "type": "npm"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}

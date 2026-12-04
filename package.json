@@ -1,0 +1,58 @@
+{
+  "name": "dsh-session-branch",
+  "version": "1.3.0",
+  "description": "Branch Chat for DeepSeek Harness: fork a session into as many parallel child conversations as you want, keep every branch in a collapsible session tree, and start a branch from any answer.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "package.json",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "dsh",
+    "branch",
+    "fork",
+    "session-tree",
+    "sidebar"
+  ],
+  "author": "adorable520665",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adorable520665/dsh-session-branch.git"
+  },
+  "homepage": "https://github.com/adorable520665/dsh-session-branch#readme",
+  "bugs": {
+    "url": "https://github.com/adorable520665/dsh-session-branch/issues"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.2-rc.1 <0.3.0"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
