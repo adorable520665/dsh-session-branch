@@ -21,10 +21,12 @@
 把下面这个索引地址加到「设置 → 插件 → 发现」的索引里：
 
 ```
-https://raw.githubusercontent.com/adorable520665/dsh-session-branch/main/index.json
+https://cdn.jsdelivr.net/gh/adorable520665/dsh-session-branch@main/index.json
 ```
 
-然后搜索「分支对话」安装即可。
+（如果 jsDelivr 打不开，换成 GitHub 原始地址：`https://raw.githubusercontent.com/adorable520665/dsh-session-branch/main/index.json`）
+
+然后搜索「分支对话」安装即可。安装前先卸载原版 `dsh-session-lineage`，两者使用同一个插件位置。
 
 ### 从 npm 安装
 
