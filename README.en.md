@@ -19,7 +19,7 @@ A DeepSeek Harness plugin that forks one session into as many **parallel** child
 Market index:
 
 ```
-https://raw.githubusercontent.com/adorable520665/dsh-session-branch/main/index.json
+https://cdn.jsdelivr.net/gh/adorable520665/dsh-session-branch/index.json
 ```
 
 Or `dsh plugin add dsh-session-branch`, or install the folder as a local plugin and restart DeepSeek Harness.

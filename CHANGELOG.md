@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.5 — 2026-12-04
+
+### Fixed
+
+- A branch created while the agent was still answering could land on disk and inside the Workspace yet never show a row: DSH's sidebar mounts only the first few Sessions of a group, so a child past that window owns no row element and neither ordering nor flashing could reach it. The branch flow now walks every supported route until the row exists — republish the membership next to the parent, widen the group's "show more" window, then visit the child and come straight back (a Session that was current always keeps its row).
+- The `uiWorkspace.forkSession` fallback passed the fork cut as `onCreated`; it now uses the documented `(sessionId, onCreated, options)` shape.
+
+### Changed
+
+- The "branch exists but the sidebar did not show it" warning now names the group window first and a page refresh second, because the window is the common cause rather than a missing Session.
+
 ## 1.3.4 — 2026-12-04
 
 ### Fixed

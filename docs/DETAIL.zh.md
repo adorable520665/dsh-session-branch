@@ -30,7 +30,7 @@ DeepSeek Harness 自带的「分叉会话」每次都在**当前会话**上继�
 
 ## 安装
 
-1. 打开 **设置 → 插件 → 发现**，点「添加索引源」，索引 URL 填 `https://cdn.jsdelivr.net/gh/adorable520665/dsh-session-branch@main/index.json`。
+1. 打开 **设置 → 插件 → 发现**，点「添加索引源」，索引 URL 填 `https://cdn.jsdelivr.net/gh/adorable520665/dsh-session-branch/index.json`。
 2. 搜索「分支对话」，点安装。
 3. **完全退出 DSH 再启动**（客户端插件在启动时加载）。
 

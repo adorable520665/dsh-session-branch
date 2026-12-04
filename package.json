@@ -1,6 +1,6 @@
 {
   "name": "dsh-session-branch",
-  "version": "1.3.4",
+  "version": "1.3.5",
   "description": "Branch Chat for DeepSeek Harness: fork a session into as many parallel child conversations as you want, keep every branch in a collapsible session tree, and start a branch from any answer.",
   "type": "module",
   "main": "lib/index.js",

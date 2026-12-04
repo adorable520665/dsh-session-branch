@@ -34,7 +34,7 @@ This plugin records the branch edge itself, so every child of the same parent st
 2. Use this index URL:
 
    ```
-   https://cdn.jsdelivr.net/gh/adorable520665/dsh-session-branch@main/index.json
+   https://cdn.jsdelivr.net/gh/adorable520665/dsh-session-branch/index.json
    ```
 
 3. Search for “Branch chat” / “分支对话” and install.
