@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.3.3 — 2026-12-04
+
+### Changed
+
+- A timed-out fork now says the branch may still be created in the background (refresh the page instead of assuming the click was lost).
+
+## 1.3.2 — 2026-12-04
+
+### Changed
+
+- The “branch exists but the sidebar did not show it” warning only fires when the Host never published the child at all; a child hidden by the sidebar's “show more” window no longer produces a false alarm.
+- The sidebar context-menu item also answers a second click with “正在创建上一个分支，请稍等” while a fork is in flight.
+
+## 1.3.1 — 2026-12-04
+
+### Fixed
+
+- **Branch chat did nothing while the agent was answering.** The click could await a Host fork that never settled, leaving the one-fork-at-a-time flag set; every later click then returned silently. Every branch call now runs under a 15 s timeout, the flag is released after a timeout or failure, and both entry points always report what happened at the bottom of the window instead of returning quietly.
+- The exact cut (`atSeq`) taken from the mounted answer is retried at the Host's latest completed turn when it is rejected, so a branch taken from an answer the Host log has not flushed yet still works.
+- A session service that is unavailable now falls back to the workspace fork entry point instead of failing immediately.
+
+### Changed
+
+- A new branch opens its parent before it is revealed, so a child created under a folded parent is visible immediately; if the row still never mounts, a message says so after 4.5 s.
+- Clicking the button a second time while a fork is in flight now shows “正在创建上一个分支，请稍等” instead of doing nothing.
+
+### Docs
+
+- `docs/DETAIL.md` / `docs/DETAIL.zh.md` are now real plugin pages: what the tree fixes, features, install steps, relation to the native fork, compatibility, FAQ and changelog.
+- New preview image for the per-answer branch button.
+
 ## 1.3.0 — 2026-12-04
 
 First public release of the branch-chat fork, based on `dsh-session-lineage` 1.2.3.

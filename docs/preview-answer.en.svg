@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" fill="none" role="img" aria-label="The assistant action row gains a Branch chat button">
+  <rect x="8" y="8" width="624" height="204" rx="18" fill="#f8fafc"/>
+  <rect x="8" y="8" width="624" height="204" rx="18" stroke="#e2e8f0" stroke-width="2"/>
+
+  <rect x="40" y="34" width="470" height="92" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <rect x="60" y="54" width="330" height="8" rx="4" fill="#94a3b8"/>
+  <rect x="60" y="74" width="404" height="8" rx="4" fill="#cbd5e1"/>
+  <rect x="60" y="94" width="250" height="8" rx="4" fill="#e2e8f0"/>
+
+  <g stroke="#94a3b8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <rect x="62" y="148" width="12" height="14" rx="3"/>
+    <path d="M66 148 v-3 a3 3 0 0 1 3 -3 h9 a3 3 0 0 1 3 3 v11 a3 3 0 0 1 -3 3 h-2"/>
+    <path d="M112 160 v-10 h-7 a3 3 0 0 1 -3 -3 v-2 a2 2 0 0 1 2 -2 h5 l4 5 h6 v12 z"/>
+    <path d="M156 148 v10 h7 a3 3 0 0 1 3 3 v2 a2 2 0 0 1 -2 2 h-5 l-4 -5 h-6 v-12 z"/>
+    <circle cx="206" cy="147" r="3.5"/>
+    <circle cx="219" cy="156" r="3.5"/>
+    <circle cx="206" cy="165" r="3.5"/>
+    <path d="M209 149 l-4 5 M209 163 l-4 -5"/>
+  </g>
+
+  <rect x="238" y="138" width="132" height="36" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <g stroke="#2563eb" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <circle cx="262" cy="150" r="3.4" fill="#2563eb" stroke="none"/>
+    <circle cx="262" cy="164" r="3.4" fill="#2563eb" stroke="none"/>
+    <circle cx="276" cy="158" r="3.4" fill="#2563eb" stroke="none"/>
+    <path d="M262 153.4 V 160.6"/>
+    <path d="M265.4 156 h7.2"/>
+  </g>
+  <text x="288" y="161" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" fill="#2563eb" font-weight="600">Branch chat</text>
+
+  <text x="40" y="196" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" fill="#64748b">Each answer's action row gains a Branch chat button: fork at that exact answer</text>
+</svg>
