@@ -1,4 +1,15 @@
-# Changelog
+## 1.3.10
+
+### Fixed
+
+- **Creating a third branch hid the third row and made every fork stutter.** The reveal clicked the group's "show more" row blind. That row is a toggle: once the group was fully expanded a click *collapsed* it, so the sidebar kept folding and unfolding on every fork and a branch created during the folded state stayed out of the mounted window. The reveal now only clicks a collapsed window (`aria-expanded="false"`) and simply waits when the group is already fully expanded, so nothing is ever collapsed and later forks cost no clicks at all.
+- **A second fork was refused for as long as the first reveal ran.** The "creating a branch" guard was held until the reveal finished (up to a couple of seconds). It is now released the moment the child exists, so clicking branch three times in a row creates 18.1, 18.2 and 18.3 instead of ignoring the later clicks.
+
+## 1.3.9
+
+### Fixed
+
+- **Creating a branch looked like nothing happened once the parent already had several children.** DSH's sidebar mounts only the first few Sessions of a group and hides the rest behind that group's own "show more" row, so a freshly forked child — which is appended last — owned no row element and the click left no visible trace even though the fork itself succeeded every time. The flow now widens only the parent's group (no other group is touched), scrolls the new row into view and flashes it; if even that cannot mount the row the toast still says the branch exists and where to look.
 
 ## 1.3.8
 
