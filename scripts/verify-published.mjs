@@ -83,7 +83,12 @@ try {
   check('host inject list is intact', JSON.stringify(module.inject ?? []).includes('sessions'), JSON.stringify(module.inject ?? []))
 
   const clientSource = readFileSync(join(root, 'lib/client.js'), 'utf8')
-  check('client registers itself with the DSH client runtime', clientSource.includes('register({') && clientSource.includes("id: 'dsh-session-lineage'"))
+  const registeredId = /register\(\{\s*id:\s*'([^']+)'/.exec(clientSource)?.[1];
+  check(
+    'client registers itself with the DSH client runtime',
+    registeredId !== undefined && registeredId === manifest.name,
+    String(registeredId),
+  )
   check('client carries the branch-chat menu group', clientSource.includes("id: 'lineage.branch-chat'"))
   check('client carries the chat answer button', clientSource.includes('data-session-lineage-branch'))
   check('client carries the fork watchdog fix', clientSource.includes('BRANCH_TIMEOUT_MS') && clientSource.includes('forkChild'))
