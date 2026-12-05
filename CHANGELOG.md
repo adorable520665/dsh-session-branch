@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.3.8
+
+### Fixed
+
+- The branch button on an answer now forks at **that** answer, even while a later turn is still streaming. Previously a running source fell back to "latest completed turn", so clicking answer #30 while #60 was streaming produced a branch that already contained #31–#60. The child now carries exactly the parent's history up to the clicked answer and never the half-written turn below it.
+
+## 1.3.6 — 2026-12-05
+
+### Fixed
+
+- **The browser half never mounted after the package rename.** The client bundle still registered itself as `dsh-session-lineage`, so the client module table — keyed by package name `dsh-session-branch` — could not find it. The Host half loaded fine, which is why the plugin looked installed while the sidebar numbers, the collapse arrows and the 「分支对话」 button were all missing.
+- **Creating a branch expanded the whole sidebar and stuttered.** The reveal ladder clicked the group's "show more" row up to six times and switched the current session twice. Creating a branch now refreshes one Workspace tree, applies the plan once, and flashes the new row when it is mounted; nothing in the sidebar gets widened, and the session you are reading stays current.
+
+### Changed
+
+- The fallback hint after a branch no longer tells you to expand every group; it says the new row is right under its parent and that a short list may need one "展开其余会话" click first.
+
 ## 1.3.5 — 2026-12-04
 
 ### Fixed
